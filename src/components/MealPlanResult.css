@@ -1,0 +1,358 @@
+.result-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Top bar */
+.result-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.result-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.result-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--saffron);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.result-username {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  text-transform: capitalize;
+}
+
+.result-goal {
+  font-size: 0.78rem;
+  color: var(--warm-gray);
+  text-transform: capitalize;
+}
+
+.btn-reset {
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--warm-gray);
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.btn-reset:hover {
+  border-color: var(--saffron);
+  color: var(--saffron);
+}
+
+.result-title {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  color: var(--text-dark);
+  margin-bottom: 2rem;
+}
+
+/* Layout */
+.result-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.section-heading {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--warm-gray);
+  margin-bottom: 1rem;
+}
+
+/* Meals */
+.meals-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.meal-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+
+.meal-card:hover {
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.meal-card-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.meal-card-header:hover {
+  background: var(--cream);
+}
+
+.meal-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.meal-icon {
+  font-size: 1.2rem;
+}
+
+.meal-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  text-transform: capitalize;
+}
+
+.meal-card-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.meal-calories {
+  font-size: 0.78rem;
+  color: var(--saffron);
+  font-weight: 500;
+  background: var(--saffron-light);
+  padding: 3px 8px;
+  border-radius: 20px;
+}
+
+.meal-chevron {
+  font-size: 0.6rem;
+  color: var(--warm-gray);
+}
+
+.meal-card-body {
+  padding: 0 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+
+.meal-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: var(--text-mid);
+  line-height: 1.5;
+}
+
+.meal-item-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--saffron);
+  margin-top: 7px;
+  flex-shrink: 0;
+}
+
+.empty-state {
+  color: var(--warm-gray);
+  font-size: 0.9rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Nutrition Card */
+.nutrition-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.calorie-badge {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.calorie-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--saffron);
+}
+
+.calorie-label {
+  font-size: 0.8rem;
+  color: var(--warm-gray);
+}
+
+.macro-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.nutrition-bar {}
+
+.nutrition-bar-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.nutrition-bar-label {
+  font-size: 0.78rem;
+  color: var(--warm-gray);
+  font-weight: 500;
+}
+
+.nutrition-bar-value {
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.nutrition-bar-track {
+  height: 6px;
+  background: var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.nutrition-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 1s ease;
+}
+
+/* Insights Card */
+.insights-card {
+  background: var(--leaf-light);
+  border: 1px solid #B7DFcb;
+  border-radius: 14px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.insights-text {
+  font-size: 0.875rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+/* Tips Card */
+.tips-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem;
+}
+
+.tips-heading {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--warm-gray);
+  margin-bottom: 0.75rem;
+}
+
+.tips-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tips-list li {
+  font-size: 0.82rem;
+  color: var(--text-mid);
+  padding-left: 14px;
+  position: relative;
+  line-height: 1.5;
+}
+
+.tips-list li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--saffron);
+  font-weight: bold;
+}
+
+/* Footer */
+.result-footer {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.result-footer p {
+  font-size: 0.75rem;
+  color: var(--warm-gray);
+  max-width: 480px;
+  line-height: 1.5;
+}
+
+.btn-generate-new {
+  padding: 10px 20px;
+  background: var(--saffron);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.btn-generate-new:hover { background: var(--saffron-dark); }
+
+@media (max-width: 700px) {
+  .result-layout {
+    grid-template-columns: 1fr;
+  }
+  .sidebar-section {
+    order: -1;
+  }
+}

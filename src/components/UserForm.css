@@ -1,0 +1,351 @@
+.form-wrapper {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* Hero */
+.form-hero {
+  text-align: center;
+  padding: 2.5rem 1rem 2rem;
+}
+
+.form-hero-title {
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  color: var(--text-dark);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.form-hero-sub {
+  color: var(--warm-gray);
+  font-size: 0.95rem;
+  max-width: 420px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Step Indicator */
+.step-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 0.5rem;
+}
+
+.step-dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--border);
+  color: var(--warm-gray);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+.step-dot.active {
+  background: var(--saffron);
+  color: white;
+}
+
+.step-dot.done {
+  background: var(--leaf);
+  color: white;
+}
+
+.step-line {
+  width: 80px;
+  height: 2px;
+  background: var(--border);
+  transition: all 0.3s ease;
+}
+
+.step-line.done {
+  background: var(--leaf);
+}
+
+.step-labels {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  margin-bottom: 2rem;
+}
+
+.step-labels span {
+  font-size: 0.72rem;
+  color: var(--border);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.step-labels span.active {
+  color: var(--warm-gray);
+}
+
+/* Form Card */
+.form-card {
+  background: var(--white);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  padding: 2rem;
+}
+
+.form-step {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.step-title {
+  font-size: 1.25rem;
+  color: var(--text-dark);
+  margin-bottom: 0.25rem;
+}
+
+/* Field */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-mid);
+}
+
+.field input,
+.field select {
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  background: var(--cream);
+  outline: none;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: var(--saffron);
+  background: white;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.optional {
+  font-weight: 400;
+  color: var(--warm-gray);
+}
+
+/* BMI Card */
+.bmi-card {
+  background: var(--saffron-light);
+  border-radius: 10px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bmi-label {
+  font-size: 0.8rem;
+  color: var(--warm-gray);
+  font-weight: 500;
+}
+
+.bmi-value {
+  font-size: 1.4rem;
+  font-weight: 600;
+  font-family: 'Playfair Display', serif;
+}
+
+.bmi-status {
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-left: auto;
+}
+
+/* Chips */
+.chip-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--cream);
+  color: var(--text-mid);
+  font-size: 0.875rem;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.chip:hover {
+  border-color: var(--saffron);
+  color: var(--saffron);
+}
+
+.chip.selected {
+  background: var(--saffron);
+  border-color: var(--saffron);
+  color: white;
+  font-weight: 500;
+}
+
+.chip-icon {
+  font-size: 1rem;
+}
+
+/* Meals slider */
+.meals-slider-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.meals-slider {
+  flex: 1;
+  accent-color: var(--saffron);
+  cursor: pointer;
+  height: 4px;
+}
+
+.meals-value {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--saffron);
+  min-width: 60px;
+}
+
+/* Activity Grid */
+.activity-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.activity-card {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--cream);
+  text-align: left;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.activity-card:hover {
+  border-color: var(--saffron);
+}
+
+.activity-card.selected {
+  border-color: var(--saffron);
+  background: var(--saffron-light);
+}
+
+.activity-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  display: block;
+}
+
+.activity-desc {
+  font-size: 0.75rem;
+  color: var(--warm-gray);
+  display: block;
+  line-height: 1.4;
+}
+
+/* Error Banner */
+.error-banner {
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  color: var(--error);
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  margin-top: 1rem;
+}
+
+/* Navigation */
+.form-nav {
+  display: flex;
+  align-items: center;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.btn-primary {
+  padding: 11px 24px;
+  background: var(--saffron);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn-primary:hover { background: var(--saffron-dark); }
+.btn-primary:active { transform: scale(0.98); }
+
+.btn-secondary {
+  padding: 11px 20px;
+  background: transparent;
+  color: var(--warm-gray);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  border-color: var(--warm-gray);
+  color: var(--text-dark);
+}
+
+.btn-submit {
+  padding: 12px 28px;
+  background: var(--leaf);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.1s;
+  letter-spacing: 0.01em;
+}
+
+.btn-submit:hover { background: #1D5C40; }
+.btn-submit:active { transform: scale(0.98); }
+
+@media (max-width: 480px) {
+  .form-card { padding: 1.5rem; }
+  .field-row { grid-template-columns: 1fr; }
+  .activity-grid { grid-template-columns: 1fr; }
+  .step-line { width: 48px; }
+}
